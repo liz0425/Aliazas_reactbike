@@ -10,7 +10,6 @@ const Hero = () => {
         <h1 className="text-4xl md:text-6xl font-bold">Ride the future</h1>
         <p className="mt-4">Explore premium bikes for every journey</p>
         </div>
-
       </section>
     </>
   )
